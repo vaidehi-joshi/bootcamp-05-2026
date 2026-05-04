@@ -1,4 +1,3 @@
-const { describe } = require('yargs');
 const { distanceBetweenPoints } = require('./index');
 
 
@@ -20,6 +19,13 @@ describe('lengthOfVerticalLine', () => {
     it('the distance between the points (0,0) and (0,5) should be 5', () => {
       const distance = distanceBetweenPoints(0,0,0,5);
       expect(distance).toBe(5);
+    });
+  });
+  
+  describe('lengthOfLineWithNegativeCoordinates', () => {
+    it('the distance between the points (-1,-3) and (-2,-5) should be 2.23606797749979', () => {
+      const distance = distanceBetweenPoints(-1,-3,-2,-5);
+      expect(distance).toBe(2.23606797749979);
     });
   });
   
