@@ -1,15 +1,9 @@
 const { distanceBetweenPoints } = require('./index');
 
-// describe('distanceBetweenPoints', () => {
-//   it('should return the distance between two points', () => {
-//     const distance = distanceBetweenPoints(0, 0, 3, 4);
-//     expect(distance).toBe(500);
-//   });
-// });``
 
-describe('distanceBetweenPoints', () => {
-  it('it should be a line', () => {
-    const distance = distanceBetweenPoints(1, 3, 1, 3);
-    expect(distance!=0).toBe(true);
+describe('lengthOfLine', () => {
+  it('the distance between the points (0,0) and (0,0) should be 0', () => {
+    const distance = distanceBetweenPoints(0,0,0,0);
+    expect(distance).toBe(0);
   });
 });
