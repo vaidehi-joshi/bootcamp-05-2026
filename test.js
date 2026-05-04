@@ -9,7 +9,7 @@ const { distanceBetweenPoints } = require('./index');
 
 describe('distanceBetweenPoints', () => {
   it('it should be a line', () => {
-    const distance = distanceBetweenPoints(1, 3, 1, 4);
+    const distance = distanceBetweenPoints(1, 3, 1, 3);
     expect(distance!=0).toBe(true);
   });
 });
